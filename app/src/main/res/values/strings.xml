@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">Signal Pulse</string>
+    <string name="nav_scanner">Scanner</string>
+    <string name="nav_history">History</string>
+    <string name="nav_strategy">Strategy</string>
+    <string name="action_scan_market">Scan market</string>
+    <string name="action_rescan">Rescan market</string>
+    <string name="demo_feed_badge">DEMO FEED • SIMULATED</string>
+    <string name="demo_feed_notice">DemoMarketDataSource is active with simulated 1M candles. Not connected to Quotex and not live trading advice.</string>
+    <string name="heuristic_score_caption">Heuristic confluence score — not a calibrated probability</string>
+    <string name="demo_result_note">Demo feed active: WIN/LOSS results are never inferred from simulated random candles. Connect a licensed MarketDataSource to verify +60s exit candles.</string>
+</resources>

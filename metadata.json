@@ -1,0 +1,6 @@
+{
+  "name": "Signal Pulse",
+  "description": "1-minute technical confluence signal scanner, OHLC candlestick chart, and result tracking starter app with EMA 9/21, RSI 14, and MACD analysis.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
